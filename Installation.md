@@ -45,6 +45,7 @@ Instructions:
 *NOTE: 'apache' is the apache web server user, some system may use different user (for example 'www-data')*
 
 Firewall:
+
 By default, when you start a vpn, VPNMAN add a rule to the "allow_vpn" chain. You have to create this chain and insert it to your INPUT chain:
 ```sh
 $ iptables -N allow_vpn
