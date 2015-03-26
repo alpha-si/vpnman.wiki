@@ -11,6 +11,7 @@ Instructions:
 $ cd ovpnctrl/Debug
 $ make clean
 $ make all
+$ make install
 ```
 
 ### Prepare database
