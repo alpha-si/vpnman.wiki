@@ -1,5 +1,5 @@
 # What is it
-VPNMAN is an open-source platform for OpenVPN management. 
+VPNMAN is an open-source platform for OpenVPN management. It provides a user-friendly WEB interface for OpenVPN server control and monitoring.
 
 # Features
 
