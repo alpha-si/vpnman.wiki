@@ -3,7 +3,7 @@
 In the configuration page of VPNMAN frontend you can set:
 
 ## Certificate Authority
-VPNMAN requires a CA to create VPN certificates. If you already had a CA keys pair you can set it using the following configuration parameters:
+VPNMAN requires a CA to create VPN certificates. If you already have CA keys pair you can set it using the following configuration parameters:
 
 <table>
 <tr><td>CA_CRT_FILE</td><td>Path of CA certificate file (.crt)</td></tr>
