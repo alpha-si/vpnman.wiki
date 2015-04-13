@@ -1,3 +1,0 @@
-# News
-
-VPNMAN sorce code will been available soon...
