@@ -41,7 +41,7 @@ Instructions:
 * Set `<vpnman_db_user>`, `<vpnman_db_pass>` and `<vpnman_db_name>` in `frontend/include/config.inc.php`
 * Using `visudo`, add the following line to the sudoers file:
 ```
-<apache> root=(root) NOPASSWD: <your_vpnman_path>/vpn/bin/openvpn.sh
+<apache> ALL=(ALL) NOPASSWD: <your_vpnman_path>/vpn/bin/openvpn.sh
 ```
 *NOTE: 'apache' is the apache web server user, some system may use different user (for example 'www-data')*
 
