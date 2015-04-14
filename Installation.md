@@ -52,3 +52,8 @@ By default, when you start a vpn, VPNMAN add a rule to the "allow_vpn" chain. Yo
 $ iptables -N allow_vpn
 $ iptables -A INPUT -j allow_vpn
 ``` 
+
+Default Login:
+
+username: admin
+password: alpha0000
