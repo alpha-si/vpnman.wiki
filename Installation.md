@@ -5,6 +5,7 @@
 Requirements:
 * GCC 4.7
 * libmysql
+* libpthread
 
 Instructions: 
 ```sh
