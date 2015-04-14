@@ -55,5 +55,5 @@ $ iptables -A INPUT -j allow_vpn
 
 Default Login:
 
-username: admin
+username: admin <br>
 password: alpha0000
