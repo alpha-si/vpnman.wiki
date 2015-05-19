@@ -1,1 +1,1 @@
-AlphaSI - VPNMAN - OpenVPN Control Platform
+AlphaSI - VPNMAN - A web-based frontend for OpenVPN server management
